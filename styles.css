@@ -294,17 +294,10 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 /* hero shot (signlive hero image) */
 .hero-device { position: relative; justify-self: center; }
 .hero-shot {
-  position: relative; width: clamp(258px, 33vw, 372px);
-  border-radius: 28px; overflow: hidden;
-  border: 1px solid var(--hairline-strong);
-  background: #05080f;
-  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255,255,255,0.1), 0 0 110px -32px var(--accent-glow);
-}
-.hero-shot::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  border-radius: inherit;
-  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
-  background: linear-gradient(180deg, rgba(77,139,255,0.06), transparent 40%);
+  position: relative; width: clamp(322px, 41vw, 465px);
+  /* no frame: image floats and dissolves into the page toward the bottom-left */
+  -webkit-mask-image: linear-gradient(to top right, transparent 2%, rgba(0,0,0,0.5) 32%, #000 60%);
+  mask-image: linear-gradient(to top right, transparent 2%, rgba(0,0,0,0.5) 32%, #000 60%);
 }
 .hero-shot img { width: 100%; height: auto; display: block; }
 /* floating caption chips around device */
