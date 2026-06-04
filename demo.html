@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Request a demo · SignCaption</title>
+  <meta name="description" content="See SignCaption working on your own content. Request a personalized demo of automated ASL interpretation, captions, and translation for your organization." />
+  <meta name="theme-color" content="#060b16" />
+  <link rel="icon" href="assets/signcaptionlogoicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html#top" aria-label="SignCaption home">
+        <span class="mark" aria-hidden="true"><img src="assets/signcaptionlogoicon.png" alt="" /></span>
+        SignCaption
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#products">Products</a>
+        <a href="index.html#why">Why SignCaption</a>
+        <a href="index.html#pioneers">Pioneers</a>
+        <a href="index.html#enterprise">Enterprise</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>
+        </button>
+        <a href="index.html" class="btn btn-ghost nav-cta-desktop">Back to home</a>
+        <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-sheet" id="mobileSheet">
+    <a href="index.html#products">Products</a>
+    <a href="index.html#why">Why SignCaption</a>
+    <a href="index.html#pioneers">Pioneers</a>
+    <a href="index.html#enterprise">Enterprise</a>
+    <a href="index.html" class="btn btn-ghost">Back to home</a>
+  </div>
+
+  <main id="top">
+    <section class="demo-hero">
+      <div class="mesh" aria-hidden="true"></div>
+      <div class="wrap demo-grid">
+        <!-- left: what to expect -->
+        <div class="demo-intro reveal">
+          <span class="eyebrow">Request a demo</span>
+          <h1>See SignCaption working on <em>your</em> content.</h1>
+          <p class="sub">Tell us a little about your team and we will tailor a walkthrough to how you actually communicate, sign, caption, and translate.</p>
+
+          <div class="expect">
+            <div class="expect-item">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><h3>A 30-minute walkthrough</h3><p>Live, with a real person, built around your use case.</p></div>
+            </div>
+            <div class="expect-item">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 3-3 3 3 5-6"/></svg></span>
+              <div><h3>Run on your own video</h3><p>Watch ASL captions and speech-to-sign generated from a clip you bring.</p></div>
+            </div>
+            <div class="expect-item">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+              <div><h3>Clear answers on rollout</h3><p>Pricing, accuracy, editorial control, and how SignLive fits your stack.</p></div>
+            </div>
+          </div>
+
+          <div class="demo-trust">
+            <div><b>10,000+</b><span>people captioning &amp; signing</span></div>
+            <div><b>1 day</b><span>typical time to hear back</span></div>
+          </div>
+        </div>
+
+        <!-- right: form -->
+        <div class="glass form-card reveal d1" id="demo-form">
+          <div class="form-head">
+            <h2>Tell us about your team</h2>
+            <p>No sales pressure. Just a clear look at what SignCaption can do for you.</p>
+          </div>
+
+          <form class="demo-form" id="demoForm" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Jordan Avery" required />
+                <span class="err-msg" id="err-name"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg> Please enter your name.</span>
+              </div>
+              <div class="field">
+                <label for="email">Work email <span class="req" aria-hidden="true">*</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@company.com" required />
+                <span class="err-msg" id="err-email"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg> Enter a valid work email.</span>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="org">Organization <span class="req" aria-hidden="true">*</span></label>
+                <input id="org" name="organization" type="text" autocomplete="organization" placeholder="Company, school, or team" required />
+                <span class="err-msg" id="err-org"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg> Tell us your organization.</span>
+              </div>
+              <div class="field">
+                <label for="role">Role</label>
+                <input id="role" name="role" type="text" autocomplete="organization-title" placeholder="Accessibility lead, developer..." />
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="size">Team size</label>
+                <select id="size" name="team_size">
+                  <option value="" selected>Select a range</option>
+                  <option>Just me</option>
+                  <option>2 to 10</option>
+                  <option>11 to 50</option>
+                  <option>51 to 200</option>
+                  <option>201 to 1,000</option>
+                  <option>More than 1,000</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="interest">Primary interest</label>
+                <select id="interest" name="interest">
+                  <option value="" selected>What brings you here?</option>
+                  <option>SignCaption Enterprise</option>
+                  <option>SignLive (real-time)</option>
+                  <option>API &amp; SDK</option>
+                  <option>Pioneers program</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" placeholder="What do you want to make accessible? Events, video libraries, an app..."></textarea>
+              <span class="hint">Optional, but it helps us tailor the demo.</span>
+            </div>
+
+            <div class="field consent">
+              <input id="consent" name="consent" type="checkbox" required />
+              <label for="consent">I agree to be contacted about my demo request and accept the <a href="#">privacy policy</a>.</label>
+            </div>
+            <span class="err-msg" id="err-consent" style="margin-top:-8px;"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg> Please accept to continue.</span>
+
+            <button type="submit" class="btn btn-primary">
+              <span class="spinner" aria-hidden="true"></span>
+              <span class="btn-label">Request a demo</span>
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+            <p class="form-foot">We reply within one business day. Your details stay private.</p>
+          </form>
+
+          <!-- success state -->
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+            <div class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+            <h2>Your request is in.</h2>
+            <p>Thanks. A member of the SignCaption team will reach out within one business day to schedule your walkthrough.</p>
+            <a href="index.html" class="btn btn-ghost">Back to home</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="about">
+          <a class="brand" href="index.html#top" aria-label="SignCaption home">
+            <span class="mark" aria-hidden="true"><img src="assets/signcaptionlogoicon.png" alt="" /></span>
+            SignCaption
+          </a>
+          <p>Empowering the Deaf and Hard of Hearing community with tools for inclusive, seamless communication with hearing people.</p>
+          <div class="socials">
+            <a href="#" aria-label="SignCaption on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#" aria-label="SignCaption on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="SignCaption on Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a>
+            <a href="#" aria-label="SignCaption on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.8 0 0 .78 0 1.74v20.52C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.74V1.74C24 .78 23.2 0 22.22 0z"/></svg></a>
+            <a href="#" aria-label="SignCaption on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+          </div>
+        </div>
+        <div class="col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html#why">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Organizations</h4>
+          <ul>
+            <li><a href="index.html#enterprise">SignCaption Enterprise</a></li>
+            <li><a href="index.html#products">SignLive</a></li>
+            <li><a href="index.html#products">API &amp; SDK</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Deaf Community</h4>
+          <ul>
+            <li><a href="#">Log in</a></li>
+            <li><a href="index.html#pioneers">Pioneers Program</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="mailto:hello@signcaption.ai">Contact us</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 SignCaption. All rights reserved.</span>
+        <span>Built with the Deaf community.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>

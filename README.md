@@ -8,9 +8,11 @@ A single-page, fully self-contained marketing site. No build step, no framework,
 
 ```
 SignCaption-Site/
-├── index.html      # all sections, semantic markup
-├── styles.css      # design tokens + every component
-├── main.js         # interactions (vanilla JS, zero dependencies)
+├── index.html      # landing page, all sections
+├── demo.html       # request-a-demo page (validated form)
+├── styles.css      # design tokens + every component (incl. form primitives)
+├── main.js         # shared interactions (nav, theme, reveal, accordion, video)
+├── demo.js         # demo form validation, states, and delivery
 ├── assets/         # videos, logos, hero image
 └── README.md
 ```
@@ -56,8 +58,16 @@ All supplied videos are used, placed by their labels:
 
 Logos ship black and are rendered white on the dark theme via a CSS filter.
 
+## The demo form
+
+`demo.html` has a fully validated request form (required fields, email format, inline errors, loading + success states, all keyboard- and screen-reader-friendly). Delivery is pluggable, set in `demo.js`:
+
+- **Default (no backend):** on submit it opens a prefilled email to `hello@signcaption.ai` and shows the confirmation. Works on any static host out of the box.
+- **With a backend:** set `FORM_ENDPOINT` to a Formspree-style URL and it will `POST` the submission instead, with error handling.
+
 ## To finish before launch
 
 - Replace the placeholder testimonial quotes and role labels (marked with a `TODO` comment in `index.html`) with confirmed attribution from each featured community member.
+- Wire the demo form to a real endpoint (`FORM_ENDPOINT` in `demo.js`) or confirm the mailto fallback is acceptable.
 - Point the navigation, login, and legal links at real destinations.
 - Swap `hello@signcaption.ai` for the real contact address if different.
