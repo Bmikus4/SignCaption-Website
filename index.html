@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SignCaption · Automated ASL interpretation, captions & translation</title>
+  <meta name="description" content="SignCaption brings automated ASL interpretation, captions, and translation into one platform. Built with the Deaf community for individuals, organizations, and developers." />
+  <meta name="theme-color" content="#060b16" />
+  <link rel="icon" href="assets/signcaptionlogoicon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SignCaption · Sign language, understood automatically" />
+  <meta property="og:description" content="Automated ASL interpretation, captions, and translation in one platform. Built with the Deaf community." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/signlive.png" />
+
+  <!-- Fonts: pragmatic CDN link for a no-build static deliverable -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============================= NAV ============================= -->
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="SignCaption home">
+        <span class="mark" aria-hidden="true"><img src="assets/signcaptionlogoicon.png" alt="" /></span>
+        SignCaption
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#why">Why SignCaption</a>
+        <a href="#pioneers">Pioneers</a>
+        <a href="#enterprise">Enterprise</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>
+        </button>
+        <a href="#enterprise" class="btn btn-primary nav-cta-desktop">Request a demo</a>
+        <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- mobile sheet -->
+  <div class="mobile-sheet" id="mobileSheet">
+    <a href="#products">Products</a>
+    <a href="#why">Why SignCaption</a>
+    <a href="#pioneers">Pioneers</a>
+    <a href="#enterprise">Enterprise</a>
+    <a href="#enterprise" class="btn btn-primary">Request a demo</a>
+  </div>
+
+  <main id="top">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+      <div class="mesh" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow reveal">ASL · Captions · Translation</span>
+          <h1 class="reveal d1">Sign language, <em>understood</em> automatically.</h1>
+          <p class="sub reveal d2">Automated ASL interpretation, captions, and translation in one platform, built with the Deaf community.</p>
+          <div class="cta-row reveal d3">
+            <a href="#products" class="btn btn-primary">Get started free
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="#enterprise" class="btn btn-ghost">Request a demo</a>
+          </div>
+        </div>
+
+        <div class="hero-device reveal d2">
+          <div class="device">
+            <span class="notch" aria-hidden="true"></span>
+            <video src="assets/avatar_ios.mp4" autoplay muted loop playsinline aria-label="SignCaption app interpreting sign language on iOS"></video>
+          </div>
+          <div class="chip chip-1 float" aria-hidden="true"><span class="dot"></span> Live captioning</div>
+          <div class="chip chip-2 float delay" aria-hidden="true">ASL &rarr; English</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- proof strip -->
+    <section class="proof">
+      <div class="wrap">
+        <span class="label">Trusted across the Deaf and Hard of Hearing community</span>
+        <div class="stats">
+          <div class="stat reveal"><b>10,000+</b><span>people captioning &amp; signing</span></div>
+          <div class="stat reveal d1"><b>ASL &harr; English</b><span>two-way, automatic</span></div>
+          <div class="stat reveal d2"><b>Deaf-vetted</b><span>accuracy you can trust</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PRODUCTS ============================= -->
+    <section class="section" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow reveal">The platform</span>
+          <h2 class="h2 reveal d1">Four products. One accessible workflow.</h2>
+          <p class="lead reveal d2">From captioning your own ASL videos to making an entire organization accessible, SignCaption covers the full path from sign to speech and back.</p>
+        </div>
+
+        <div class="bento">
+          <!-- SignCaption (individuals) -->
+          <article class="glass tile tile-signcaption reveal">
+            <div class="copy">
+              <span class="kicker">For individuals</span>
+              <h3>SignCaption</h3>
+              <p>Create or upload videos in ASL and generate accurate captions in seconds, not hours.</p>
+              <ul>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Instant ASL-to-caption sync</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Manual editor for full control</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Export and share anywhere</li>
+              </ul>
+              <p class="price">Free to start <b>·</b> Pro from <b>$19.99/mo</b></p>
+            </div>
+            <div class="media">
+              <video src="assets/avatar_ios.mp4" autoplay muted loop playsinline aria-label="SignCaption captioning demo"></video>
+            </div>
+          </article>
+
+          <!-- SignLive -->
+          <article class="glass tile tile-signlive reveal d1">
+            <span class="kicker">Real-time</span>
+            <h3>SignLive</h3>
+            <p>Real-time ASL interpretation and live captions for events, meetings, and broadcasts.</p>
+            <div class="media">
+              <img src="assets/signlive.png" alt="SignLive interpreting a live session on a phone, showing an on-screen interpreter and captions" loading="lazy" />
+            </div>
+          </article>
+
+          <!-- Enterprise -->
+          <article class="glass tile tile-enterprise reveal" id="enterprise-tile">
+            <span class="kicker">For organizations</span>
+            <h3>SignCaption Enterprise</h3>
+            <p>Automatic captions at scale, with a dashboard to review, edit, and approve every line before it ships.</p>
+            <div class="badges">
+              <span class="badge">Predictable billing</span>
+              <span class="badge">Full editorial control</span>
+              <span class="badge">Speech &rarr; ASL</span>
+              <span class="badge">Deaf-vetted</span>
+            </div>
+          </article>
+
+          <!-- API & SDK -->
+          <article class="glass tile tile-api reveal d1">
+            <span class="kicker">For developers</span>
+            <h3>API &amp; SDK</h3>
+            <p>Build sign recognition and sign production into any web or mobile product.</p>
+            <pre class="code"><span class="k">import</span> { SignCaption } <span class="k">from</span> <span class="s">"@signcaption/sdk"</span>;
+
+<span class="c">// ASL video in, captions out</span>
+<span class="k">const</span> caption = <span class="k">await</span> SignCaption.recognize({
+  video: stream,
+  output: <span class="s">"text"</span>,
+});</pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= WHY ============================= -->
+    <section class="section why" id="why">
+      <div class="mesh" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2 reveal">Built with the community, not just for it.</h2>
+          <p class="lead reveal d1">Our mission is to empower the Deaf and Hard of Hearing communities with tools that make communication with hearing people seamless, on both sides of the conversation.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-points reveal">
+            <div class="why-point">
+              <h3><span class="n">01</span> Built by Deaf people</h3>
+              <p>Designed with authentic community input and lived experience, so the technology fits how people actually sign.</p>
+            </div>
+            <div class="why-point">
+              <h3><span class="n">02</span> Always evolving</h3>
+              <p>Every correction trains a system that gets sharper. The community shapes the future of sign language technology.</p>
+            </div>
+            <div class="why-point">
+              <h3><span class="n">03</span> Vetted for accuracy</h3>
+              <p>Our models are Deaf-vetted, protecting your message and your brand whether you publish one video or thousands.</p>
+            </div>
+          </div>
+
+          <aside class="glass reveal d1" style="padding: clamp(28px,4vw,44px); display:flex; flex-direction:column; justify-content:center;">
+            <p style="font-family:var(--font-display); font-weight:500; font-size:clamp(1.4rem,2.6vw,2rem); line-height:1.2; letter-spacing:-0.02em;">
+              Technology should <span class="accent">empower</span> Deaf lives, not just accommodate them.
+            </p>
+            <p style="color:var(--text-3); margin-top:16px; font-size:14px; font-weight:600;">The SignCaption mission</p>
+            <div style="display:flex; gap:32px; margin-top:28px; flex-wrap:wrap;">
+              <div><b style="font-family:var(--font-display); font-size:1.6rem; display:block;">100%</b><span style="font-size:13px;color:var(--text-3);">editorial control at scale</span></div>
+              <div><b style="font-family:var(--font-display); font-size:1.6rem; display:block;">Minutes</b><span style="font-size:13px;color:var(--text-3);">to set up, not weeks</span></div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- single allowed marquee: who it serves -->
+        <div class="marquee reveal d2" aria-label="Who SignCaption serves">
+          <div class="marquee-track">
+            <span class="pill">Content creators</span>
+            <span class="pill">Educators &amp; students</span>
+            <span class="pill">Deaf &amp; HoH creators</span>
+            <span class="pill">Enterprise teams</span>
+            <span class="pill">Non-profits</span>
+            <span class="pill">Live events</span>
+            <span class="pill">Broadcast</span>
+            <span class="pill">Customer support</span>
+            <!-- duplicate for seamless loop -->
+            <span class="pill">Content creators</span>
+            <span class="pill">Educators &amp; students</span>
+            <span class="pill">Deaf &amp; HoH creators</span>
+            <span class="pill">Enterprise teams</span>
+            <span class="pill">Non-profits</span>
+            <span class="pill">Live events</span>
+            <span class="pill">Broadcast</span>
+            <span class="pill">Customer support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PIONEERS ============================= -->
+    <section class="section pioneers" id="pioneers">
+      <div class="wrap">
+        <div class="inner reveal">
+          <div class="grid">
+            <div class="video-wrap">
+              <video id="pioneersVideo" src="assets/pioneers-intro.mp4#t=0.5" muted loop playsinline preload="metadata" aria-label="Introduction to the SignCaption Pioneers program"></video>
+              <div class="play" data-video="pioneersVideo">
+                <button aria-label="Play the Pioneers introduction video">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="copy">
+              <span class="eyebrow">Pioneers program</span>
+              <h2>Shape what comes next.</h2>
+              <p>Join a select group of SignCaption users testing real-time ASL-to-voice, voice-to-ASL, and live captioning before anyone else.</p>
+              <ul class="perks">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> The full real-time translation toolkit</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> A direct line to the product team</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> Exclusive Pioneer perks at no cost</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg> First access to every new feature</li>
+              </ul>
+              <a href="#enterprise" class="btn btn-primary">Apply to the program</a>
+              <p class="note">Limited pilot spots. Available to active SignCaption users.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= TESTIMONIALS ============================= -->
+    <!-- TODO: replace placeholder quotes and role labels with confirmed attribution for each featured community member. -->
+    <section class="section" id="stories">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2 reveal">Hear it from the people who matter most.</h2>
+          <p class="lead reveal d1">Real members of the community on what changes when sign language is finally understood by the tools they use every day.</p>
+        </div>
+
+        <div class="tcards">
+          <article class="glass tcard reveal">
+            <div class="vid">
+              <video id="t1" src="assets/testimony-1.mp4#t=0.5" muted loop playsinline preload="metadata" aria-label="Community testimonial video"></video>
+              <div class="play-sm" data-video="t1"><button aria-label="Play testimonial"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div>
+            </div>
+            <div class="body">
+              <blockquote>"Captioning a video used to take my whole evening. With SignCaption it is ready in minutes."</blockquote>
+              <div class="who">
+                <span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
+                <div class="meta"><b>ASL creator</b><span>Posts daily on TikTok &amp; Reels</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass tcard reveal d1">
+            <div class="vid">
+              <video id="t2" src="assets/testimony-2.mp4#t=0.5" muted loop playsinline preload="metadata" aria-label="Community testimonial video"></video>
+              <div class="play-sm" data-video="t2"><button aria-label="Play testimonial"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div>
+            </div>
+            <div class="body">
+              <blockquote>"Our town halls are finally accessible to every employee, live, without booking weeks ahead."</blockquote>
+              <div class="who">
+                <span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
+                <div class="meta"><b>Accessibility lead</b><span>Enterprise team</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass tcard reveal d2">
+            <div class="vid">
+              <video id="t4" src="assets/testimony-4.mp4#t=0.5" muted loop playsinline preload="metadata" aria-label="Community testimonial video"></video>
+              <div class="play-sm" data-video="t4"><button aria-label="Play testimonial"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div>
+            </div>
+            <div class="body">
+              <blockquote>"Being part of the Pioneers program means the tools actually listen to how we sign."</blockquote>
+              <div class="who">
+                <span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
+                <div class="meta"><b>SignCaption Pioneer</b><span>Early-access community</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= DEMO CTA ============================= -->
+    <section class="section cta-band" id="enterprise">
+      <div class="wrap">
+        <div class="panel reveal">
+          <h2>Make every event, video, and meeting accessible.</h2>
+          <p>Connect SignCaption to your workflow and reach more people, automatically. Talk to us about a plan built for your organization.</p>
+          <div class="cta-row">
+            <a href="mailto:hello@signcaption.ai?subject=SignCaption%20demo%20request" class="btn btn-primary">Request a demo
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="#products" class="btn btn-ghost">Get started free</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= FAQ ============================= -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2 reveal">Questions, answered.</h2>
+        </div>
+        <div class="faq-grid reveal d1">
+          <div class="faq-item" aria-expanded="false">
+            <button class="faq-q">How accurate are the automatic captions?
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="faq-a"><div class="inner">Our ASL-to-text models are optimized for American Sign Language and Deaf-vetted for accuracy. For organizations, a review dashboard lets your team edit and approve every line before it ships, so you reach full accuracy where it matters most.</div></div>
+          </div>
+          <div class="faq-item" aria-expanded="false">
+            <button class="faq-q">Which sign languages do you support?
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="faq-a"><div class="inner">SignCaption is built for American Sign Language today, with more sign languages rolling out as the platform expands. Both recognition and production models improve continuously with input from the community.</div></div>
+          </div>
+          <div class="faq-item" aria-expanded="false">
+            <button class="faq-q">Can I use SignCaption for live events?
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="faq-a"><div class="inner">Yes. SignLive connects to your audio system to provide real-time ASL interpretation and live captioning, with human interpreters available when you need them and automation when speed and availability matter.</div></div>
+          </div>
+          <div class="faq-item" aria-expanded="false">
+            <button class="faq-q">Is there a free plan?
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="faq-a"><div class="inner">Yes. The free plan gives you a best-in-class manual captioning experience at no cost. Automatic ASL-to-text captioning and AI voiceovers are part of Pro, and Enterprise adds batch processing, custom billing, and premium onboarding.</div></div>
+          </div>
+          <div class="faq-item" aria-expanded="false">
+            <button class="faq-q">How do developers integrate it?
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="faq-a"><div class="inner">The API and React and React Native SDKs let you embed ASL recognition and production directly into your apps, with real-time communication, cross-platform deployment, and a developer-friendly integration path.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="about">
+          <a class="brand" href="#top" aria-label="SignCaption home">
+            <span class="mark" aria-hidden="true"><img src="assets/signcaptionlogoicon.png" alt="" /></span>
+            SignCaption
+          </a>
+          <p>Empowering the Deaf and Hard of Hearing community with tools for inclusive, seamless communication with hearing people.</p>
+          <div class="socials">
+            <a href="#" aria-label="SignCaption on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#" aria-label="SignCaption on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="SignCaption on Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a>
+            <a href="#" aria-label="SignCaption on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.8 0 0 .78 0 1.74v20.52C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.74V1.74C24 .78 23.2 0 22.22 0z"/></svg></a>
+            <a href="#" aria-label="SignCaption on TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#why">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Organizations</h4>
+          <ul>
+            <li><a href="#enterprise">SignCaption Enterprise</a></li>
+            <li><a href="#products">SignLive</a></li>
+            <li><a href="#products">API &amp; SDK</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Deaf Community</h4>
+          <ul>
+            <li><a href="#">Log in</a></li>
+            <li><a href="#pioneers">Pioneers Program</a></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="mailto:hello@signcaption.ai">Contact us</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SignCaption. All rights reserved.</span>
+        <span>Built with the Deaf community.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
